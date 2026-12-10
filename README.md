@@ -16,7 +16,7 @@ dependencies:
 ```
 ```
 // init varioqub
-Varioqub.initVarioqubWithAppMetricaAdapter(VarioqubSettings("<YOUR_CLIENT_ID>"));
+await Varioqub.initVarioqubWithAppMetricaAdapter(VarioqubSettings("<YOUR_CLIENT_ID>"));
 
 // fetch config with flags
 Varioqub.fetchConfig().then((value) {
@@ -29,7 +29,7 @@ Varioqub.fetchConfig().then((value) {
 });
 
 // use flag from config
-Varioqub.getString("key", "defaultValue");
+final flag = await Varioqub.getString("key", "defaultValue");
 ```
 
 ## Notes
